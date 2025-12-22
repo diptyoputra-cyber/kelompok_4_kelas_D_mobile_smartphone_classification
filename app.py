@@ -14,7 +14,7 @@ def load_and_train():
 
 model = load_and_train()
 
-st.title("🚀 Mobile Price Classifier")
+st.title("Mobile Price Classifier")
 st.write("Prediksi kategori harga berdasarkan spesifikasi.")
 
 # Input sesuai fitur dataset
